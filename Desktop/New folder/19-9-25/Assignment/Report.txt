@@ -1,0 +1,25 @@
+CLASS 7TH
+Average marks : 423.25
+Highest marks : Ahmed Rauf 426
+Lowest marks  : Faisal Qureshi 418
+
+CLASS 8TH
+Average marks : 422.4
+Highest marks : Zainab Aslam 429
+Lowest marks  : Usman Riaz 420
+
+CLASS 9TH
+Average marks : 433.5
+Highest marks : Maryam Noor 440
+Lowest marks  : Ayesha Malik 426
+
+CLASS 10TH
+Average marks : 422.8
+Highest marks : Bilal Ahmed 425
+Lowest marks  : Owais Tariq 421
+
+SCHOOL LEVEL
+Average marks : 426.0
+Highest marks : Maryam Noor 440
+Lowest marks  : Faisal Qureshi 418
+

@@ -1,0 +1,9 @@
+MongoDB Atlas
+
+mudassirishaq8
+lm6VkNc67xpZhTQY
+
+mudassirishaq8
+5MyJ2i20t3kIW9uF
+
+mongodb+srv://mudassirishaq8:5MyJ2i20t3kIW9uF@cluster0.ybdqd4s.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0

@@ -1,0 +1,57 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
+/*.n1 {
+   position: relative;
+   width: 100%;
+   height: 80%;
+   border: 2px solid black;
+   background-color: red;
+}*/
+/*.n1 {
+  width: 100vw;
+  height: 100vh;
+  background: red;
+  position: relative;
+
+}
+
+.n2 {
+    position: absolute;
+    top: 30%;
+    bottom: 30%;
+    right: 30%;
+    left: 30%;
+    border: 2px solid black;
+    background-color: green;
+
+  
+}
+
+.n3 {
+    position: absolute;
+    top: 40%;
+    bottom: 40%;
+    right: 40%;
+    left: 40%;
+    border: 2px solid black;
+    background-color: yellow;
+
+  
+}*/
+
+
+.c1 {
+    display: flex;
+    justify-content: center;
+}
+
+
